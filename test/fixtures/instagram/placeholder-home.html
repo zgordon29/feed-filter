@@ -1,0 +1,43 @@
+<!--
+  PLACEHOLDER: a hand-written stand-in for instagram.com's home feed on iPhone.
+  It uses only the hrefs and aria-labels the script relies on. data-test
+  attributes exist only so the placeholder tests can find things; real pages
+  don't have them. Add real snapshots next to this file (see README); the
+  invariant tests run against every .html file in this folder.
+-->
+<main role="main">
+  <div data-test="feed">
+    <article data-test="post-normal">
+      <a href="/alice_example/">alice_example</a>
+      <a href="/p/AAAA1111/">2h</a>
+      <img alt="Photo by alice_example" src="data:,">
+      <a href="/explore/tags/sunset/" data-test="hashtag-link">#sunset</a>
+    </article>
+
+    <article data-test="post-reel">
+      <a href="/bob_example/">bob_example</a>
+      <a href="/reel/BBBB2222/" data-test="reel-link">3h</a>
+      <video aria-label="Reel by bob_example"></video>
+    </article>
+
+    <article data-test="post-suggested">
+      <div aria-label="Suggested for you"></div>
+      <a href="/carol_example/">carol_example</a>
+      <a href="/p/CCCC3333/">1d</a>
+    </article>
+
+    <article data-test="post-suggested-text">
+      <span>Suggested for you</span>
+      <a href="/dave_example/">dave_example</a>
+      <a href="/p/DDDD4444/">2d</a>
+    </article>
+  </div>
+</main>
+
+<nav aria-label="Primary" data-test="bottom-nav">
+  <div data-test="tab-home"><a href="/" aria-label="Home">Home</a></div>
+  <div data-test="tab-explore"><a href="/explore/" aria-label="Search and explore">Search</a></div>
+  <div data-test="tab-reels"><a href="/reels/" aria-label="Reels">Reels</a></div>
+  <div data-test="tab-messages"><a href="/direct/inbox/" aria-label="Messages">Messages</a></div>
+  <div data-test="tab-profile"><a href="/me_example/" aria-label="Profile">Profile</a></div>
+</nav>

@@ -1,0 +1,5 @@
+node_modules/
+.npm-cache/
+# Real page snapshots can contain your username, DMs and followers. Name them
+# *.private.html to keep them out of the public repo.
+test/fixtures/**/*.private.html

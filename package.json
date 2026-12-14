@@ -1,0 +1,13 @@
+{
+  "name": "feed-filter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Safari userscripts for iPhone that hide Reels, Explore and Shorts on Instagram and YouTube.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}

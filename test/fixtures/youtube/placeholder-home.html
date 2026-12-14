@@ -1,0 +1,34 @@
+<!--
+  PLACEHOLDER: a hand-written stand-in for m.youtube.com's home page on iPhone.
+  It uses only the hrefs and aria-labels the script relies on. data-test
+  attributes exist only so the placeholder tests can find things; real pages
+  don't have them. Add real snapshots next to this file (see README); the
+  invariant tests run against every .html file in this folder.
+-->
+<div role="main">
+  <div data-test="feed">
+    <div data-test="video-1">
+      <a href="/watch?v=aaaaaaaaaaa">A normal video</a>
+      <a href="/@channel_one">Channel one</a>
+    </div>
+
+    <div data-test="shorts-shelf">
+      <div><h2>Shorts</h2></div>
+      <div data-test="short-1"><a href="/shorts/sssssssss01">Short one</a></div>
+      <div data-test="short-2"><a href="/shorts/sssssssss02">Short two</a></div>
+      <div data-test="short-3"><a href="/shorts/sssssssss03">Short three</a></div>
+    </div>
+
+    <div data-test="video-2">
+      <a href="/watch?v=bbbbbbbbbbb">Another normal video</a>
+      <a href="/@channel_two">Channel two</a>
+    </div>
+  </div>
+</div>
+
+<div role="tablist" aria-label="Navigation" data-test="pivot-bar">
+  <div role="tab" data-test="tab-home"><a href="/" aria-label="Home">Home</a></div>
+  <div role="tab" data-test="tab-shorts"><a href="/shorts" aria-label="Shorts">Shorts</a></div>
+  <div role="tab" data-test="tab-subscriptions"><a href="/feed/subscriptions" aria-label="Subscriptions">Subscriptions</a></div>
+  <div role="tab" data-test="tab-you"><a href="/feed/library" aria-label="You">You</a></div>
+</div>
